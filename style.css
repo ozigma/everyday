@@ -149,11 +149,11 @@ body {
   
   --bs-border-color: #F7F7F7;
 
-  --bs-secondary-rgb: 230, 243, 251;
+  --bs-secondary-rgb: 216, 230, 213;
   /* --bs-success-rgb: 238, 245, 228; */
   --bs-danger-rgb: 249, 235, 231;
   --bs-warning-rgb: 255, 249, 235;
-  --bs-info-rgb: 230, 243, 250;
+  --bs-info-rgb: 220, 245, 200;
 }
 .btn-primary {
   --bs-btn-color: #fff;
